@@ -1,7 +1,5 @@
 # Stop Subscribing — Reel Starter (free)
 
-[![Skills Playground](https://skillsplayground.com/badges/installs/reel-script-starter.svg)](https://skillsplayground.com/skills/reel-script-starter/)
-
 **Stop renting an editor by the month.** This free starter gives you the three things that decide whether a 30-second vertical reel works: a 5-line script, a 10-point pre-publish scorecard, and a small Claude Code skill that turns your notes into a shot-by-shot plan.
 
 No signup, no email, no subscription. MIT licensed.
